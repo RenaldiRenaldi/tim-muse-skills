@@ -26,6 +26,12 @@ Copy each folder into your own `~/workspace/custom-skills/` so your agent can re
 | auto-editor | Auto-cut silent parts from video/audio (CLI, no longer on pip — binary/Homebrew) | 6,265 |
 | chrome-devtools-mcp | Chrome DevTools for agents — visual self-check in a live browser before export | 60,166 |
 | ffmpeg | Multimedia Swiss-army knife — encode/export MP4, burn subtitles (v8.1.2 installed) | 68,708 |
+| suno-music-video | Cara bikin video musik gaya Aqib Nasaki (Muse + Suno) — rumus 68 adegan, HUD, lirik 30 baris | — |
+| sosmed-monetisasi | Strategi hasilkan uang dari sosmed: YouTube YPP, TikTok Affiliate, syarat, larangan monetisasi | — |
+
+## Deto (video builder, baru 3 Des 2026)
+Baca `DETO-BRIEF.md` dulu — peran, aturan, tugas pertama (video Lentera).
+Bahan kerja di folder `chillsenja/` (lirik + studi video referensi).
 
 ## Rules that apply to all of these
 - Free first. Never pay without Rey's explicit permission.
